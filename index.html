@@ -33,7 +33,10 @@
   </div>
 </header>
 
-<img class="hero-band" src="assets/abc-scene-header.svg" alt="Illustration of Aberdeen beach: a swimmer, a dolphin, a dipper, a surfer riding the wave, and Girdle Ness lighthouse.">
+<picture class="hero-scene">
+  <source media="(max-width: 640px)" srcset="assets/hero/beach-tall.webp">
+  <img src="assets/hero/beach-wide.webp" srcset="assets/hero/beach-wide-1200.webp 1200w, assets/hero/beach-wide.webp 2287w" sizes="100vw" width="2287" height="740" alt="Illustration of Aberdeen beach at sunrise: a surfer and a swimmer in the waves, a dolphin, walkers and a dog on the sand, a lifeguard, and the harbour lighthouse beyond.">
+</picture>
 
 <main>
   <div class="wrap">
@@ -41,6 +44,20 @@
       <p class="eyebrow">Aberdeen Beach Community</p>
       <h1>We&rsquo;re the people who use Aberdeen beach &mdash; in the water or not.</h1>
       <p class="lede">A volunteer-run Scottish charity (SC055475) representing surfers, swimmers, lifesavers and walkers &mdash; and building a proper base for all of them at the beach.</p>
+      <div class="ctas">
+        <a class="btn sun" href="clubhouse.html">The clubhouse plan &rarr;</a>
+        <a class="btn secondary" href="get-involved.html">Get involved</a>
+      </div>
+    </section>
+
+    <section class="block">
+      <h2>Who the beach is for</h2>
+      <ul class="iconstrip">
+        <li><img src="assets/icons/surfing.webp" alt="" width="96" height="96"><span>Surfing</span></li>
+        <li><img src="assets/icons/sea-swimming.webp" alt="" width="96" height="96"><span>Sea swimming</span></li>
+        <li><img src="assets/icons/lifesaving.webp" alt="" width="96" height="96"><span>Lifesaving</span></li>
+        <li><img src="assets/icons/beach-walking.webp" alt="" width="96" height="96"><span>Beach walking</span></li>
+      </ul>
     </section>
 
     <section class="block">
@@ -70,16 +87,19 @@
       <h2>Where to go next</h2>
       <div class="grid3">
         <a class="linkcard" href="clubhouse.html">
+          <img class="cardicon" src="assets/icons/clubhouse.webp" alt="" width="64" height="64">
           <h3>Beach Club House</h3>
           <p>What we&rsquo;re building, and why.</p>
           <p class="arrow">See the project &rarr;</p>
         </a>
         <a class="linkcard" href="get-involved.html">
+          <img class="cardicon" src="assets/icons/volunteers.webp" alt="" width="64" height="64">
           <h3>Get Involved</h3>
           <p>Join, pledge, or come to a meeting.</p>
           <p class="arrow">Get involved &rarr;</p>
         </a>
         <a class="linkcard" href="activities.html">
+          <img class="cardicon" src="assets/icons/water-safety.webp" alt="" width="64" height="64">
           <h3>Beach Activities</h3>
           <p>What people actually do here.</p>
           <p class="arrow">Have a look &rarr;</p>

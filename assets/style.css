@@ -53,6 +53,27 @@ p:last-child { margin-bottom:0; }
 /* ---------- hero (home only) ---------- */
 .hero-band { display:block; width:100%; height:clamp(160px,32vw,300px); object-fit:cover; background:var(--cream); }
 
+/* ---------- illustrated hero (home) ---------- */
+.hero-scene { display:block; background:var(--cream); border-bottom:3px solid var(--navy); }
+.hero-scene img { width:100%; height:auto; max-height:520px; object-fit:cover; object-position:center 60%; }
+
+.ctas { display:flex; flex-wrap:wrap; gap:12px; margin-top:20px; }
+.ctas .btn { margin-top:0; }
+.btn.sun { background:var(--sun); color:#fff; }
+.btn.sun:hover { background:#C96E1F; }
+
+/* ---------- round illustrated icons ---------- */
+.iconstrip { list-style:none; margin:18px 0 0; padding:0; display:grid; grid-template-columns:repeat(4,1fr); gap:18px; }
+.iconstrip li { display:flex; flex-direction:column; align-items:center; gap:10px; text-align:center; }
+.iconstrip img { width:96px; height:96px; }
+.iconstrip span {
+  font-family:'Archivo','Helvetica Neue',Arial,sans-serif; font-weight:700; font-size:.8rem;
+  letter-spacing:.08em; text-transform:uppercase; color:var(--navy);
+}
+@media (max-width:560px) { .iconstrip { grid-template-columns:repeat(2,1fr); } }
+.cardicon { width:64px; height:64px; margin-bottom:12px; }
+.iconcard img.roundicon { width:64px; height:64px; margin-bottom:10px; }
+
 /* ---------- page title band (inner pages) ---------- */
 .pageband { background:var(--cream); border-bottom:3px solid var(--navy); }
 .pageband .wrap { padding:36px 24px 30px; }
